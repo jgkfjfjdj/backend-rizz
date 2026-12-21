@@ -18,9 +18,9 @@ from jose import jwt
 # if you gotta change keys/tokens just do it here and dont dig through the whole file like a maniac
 class GameInfo:
     def __init__(self):
-        self.TitleId: str = ""
-        self.SecretKey: str = ""
-        self.ApiKey: str = ""
+        self.TitleId: str = "BC3BB"
+        self.SecretKey: str = "7GZSS55A16BU4KQMNYKUK31N4XXE5ECERBMD9I9NTT68CJRDAJ"
+        self.ApiKey: str = "OC|1430614706811519|9b27d29c819ae6df19c81f192e915ce6"
         # webhook spots, leave blank if you dont want spam in discord
         self.PlayfabAuthenticationWebhook: str = "https://ptb.discord.com/api/webhooks/1584424084824133712/cIERqACdoY8JmpLwkk7DVn3vVh7wtAM5tpKC1Tl-Qrer-Hszu8rjxpPhFpubypBxk5bO"
         self.QuestsWebhook: str = "https://ptb.discord.com/api/webhooks/1584424084824133712/cIERqACdoY8JmpLwkk7DVn3vVh7wtAM5tpKC1Tl-Qrer-Hszu8rjxpPhFpubypBxk5bO"
